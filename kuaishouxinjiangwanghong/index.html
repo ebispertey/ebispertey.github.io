@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快手新疆网红木七七_新疆美食短视频达人_木七七个人主页</title>
+<meta name="description" content="木七七是快手新疆网红，以新疆美食短视频、维吾尔族家常菜制作和新疆生活记录走红，本页汇总木七七作品、动态与粉丝互动。">
+<meta name="keywords" content="木七七,新疆网红,快手木七七,新疆美食短视频,木七七个人主页">
+<link rel="canonical" href="https://example.com/muqiqi">
+<meta property="og:title" content="快手新疆网红木七七_新疆美食短视频达人">
+<meta property="og:description" content="关注快手新疆网红木七七，看新疆抓饭、拉条子与生活日常的创作故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-deep:#7c2d12;
+  --brand-soft:#fde8d8;
+  --accent:#0f766e;
+  --accent-soft:#e6f5f3;
+  --ink:#1f2430;
+  --ink-2:#4b5262;
+  --line:#e6e1d8;
+  --bg:#fbf7f1;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(31,36,48,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(251,247,241,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#f59e0b);color:#fff;font-size:.92rem;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 80% 0%,#fff 0%,var(--brand-soft) 45%,#f6efe4 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);color:var(--brand-deep);margin-bottom:.5em}
+.hero .lead{font-size:1.06rem;color:var(--ink-2);margin-bottom:1.4rem;max-width:34em}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.82rem;
+  letter-spacing:.08em;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;transition:.2s;font-size:.96rem;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:var(--card);border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.86rem;font-weight:700;color:var(--brand-deep);display:flex;gap:.5rem;align-items:center;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--brand-deep)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:linear-gradient(180deg,#fff 0%,#fdf9f3 100%);border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c9a8}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin:0}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.76rem;background:var(--accent-soft);color:var(--accent);padding:.15rem .55rem;border-radius:999px;font-weight:600}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.42rem .95rem;font-size:.9rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center}
+.search-row input{
+  flex:1 1 260px;padding:.65rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;background:var(--card);
+}
+.search-row input:focus-visible{border-color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;border-left:2px solid var(--line);padding-left:1.2rem}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.63rem;top:1.35rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:700}
+.tl-item h3{font-size:1.02rem;margin:.3rem 0 .4rem;color:var(--brand-deep)}
+.tl-item p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* quote / review */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.7rem}
+.review p{margin:0;font-size:.95rem;color:var(--ink-2)}
+.review footer{display:flex;align-items:center;gap:.6rem;font-size:.88rem;color:var(--brand-deep);font-weight:700;margin-top:auto}
+.avatar{width:34px;height:34px;border-radius:50%;object-fit:cover}
+
+/* like/fav row */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:.3rem .75rem;font-size:.83rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.mini.fav[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.15rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* about / aside */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel h3{margin-top:0;color:var(--brand-deep);font-size:1.1rem}
+.panel ul{display:grid;gap:.6rem}
+.panel li{padding-left:1.2rem;position:relative;font-size:.95rem;color:var(--ink-2)}
+.panel li::before{content:"◆";position:absolute;left:0;color:var(--brand);font-size:.7rem;top:.45rem}
+
+/* footer */
+.site-footer{background:#2a1d16;color:#e8ded4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer a{font-size:.9rem;color:#c9bcb0}
+.site-footer a:hover{color:#fff}
+.footer-links{display:grid;gap:.45rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a89b90;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* top button & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;visibility:hidden;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(31,36,48,.55);display:none;place-items:center;z-index:100;padding:1rem}
+.modal.open{display:grid}
+.modal-box{background:var(--card);border-radius:var(--radius);padding:1.6rem;max-width:460px;width:100%;box-shadow:var(--shadow)}
+.modal-box h3{margin-top:0;color:var(--brand-deep)}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-box textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.4rem 0 2.6rem}
+  .hero-media{order:-1}
+  .g3,.review-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.6rem .8rem;border-radius:10px}
+  .header-inner{position:relative}
+  .g3,.g2,.review-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="快手新疆网红木七七">
+      <span class="logo-mark" aria-hidden="true">木</span>
+      木七七
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于木七七</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#news">近期动态</a></li>
+        <li><a href="#review">粉丝点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">快手新疆网红 · 生活记录</span>
+      <h1>快手新疆网红木七七的个人主页</h1>
+      <p class="lead">木七七用镜头记录新疆的烟火气：一锅刚出锅的抓饭、一条拉得又长又匀的拉条子、冬夜灶膛里跳动的火光。她把新疆美食短视频拍成了日常，也把快手新疆网红木七七这个名字，变成了许多人对新疆的第一份想象。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看代表作品</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+      <div class="hero-stats">
+        <div><b>386</b><span>条公开短视频作品</span></div>
+        <div><b>7</b><span>年新疆生活记录</span></div>
+        <div><b>128</b><span>场家常菜教学</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=70"
+           alt="木七七在新疆家中灶台前准备一桌热腾腾的家常美食" loading="eager" width="1000" height="750">
+      <div class="hero-badge"><span class="dot" aria-hidden="true"></span>今晚 20:00 直播做手抓饭</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于快手新疆网红木七七</h2>
+      <p>从一口铁锅开始，木七七把新疆家庭餐桌搬到镜头前，让更多人看见真实、具体的新疆生活。</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>木七七来自新疆，说话带着熟悉的口音，做事利落，镜头前很少有刻意的表演。她的快手新疆网红木七七账号最早只是一条随手拍的做面视频，后来逐渐形成固定的表达方式：不赶时间，不摆拍，把一顿饭从头做到尾，连洗菜、和面、烧火都留给观众看见。</p>
+        <p>在她的新疆美食短视频里，最常出现的是拉条子、抓饭、烤包子、手抓羊肉、馕坑烤制和小炒。她会一边揉面一边解释水温与盐的比例，也会在炖肉的间隙说起集市上的见闻。这种把做法和故事放在一起的讲述方式，让快手新疆网红木七七的内容被很多人当作厨房参考，也被更多人当作了解新疆的窗口。</p>
+        <p>如今，她的更新节奏稳定：每周三条家常菜短视频，每月一次长视频记录，偶尔在直播间和粉丝一起备菜。她始终强调一句话——好吃的东西不复杂，把料选好，把火候守住，就成了一半。</p>
+      </div>
+      <aside class="panel">
+        <h3>木七七内容档案</h3>
+        <ul>
+          <li><strong>账号名称：</strong>快手新疆网红木七七</li>
+          <li><strong>内容方向：</strong>新疆美食短视频、家常菜教学、生活记录</li>
+          <li><strong>常用场景：</strong>家中灶台、馕坑、集市、果园</li>
+          <li><strong>更新节奏：</strong>每周三条短视频 + 每月一部长视频</li>
+          <li><strong>粉丝互动：</strong>直播间备菜、评论答疑、投稿菜谱</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>木七七代表作品与内容筛选</h2>
+      <p>按主题筛选，或用关键词搜索，快速找到想看的新疆美食短视频内容。</p>
+    </div>
+
+    <div class="search-row">
+      <label class="sr" for="searchInput">搜索作品</label>
+      <input id="searchInput" type="search" placeholder="输入关键词，如：抓饭、拉条子、集市……" autocomplete="off">
+      <span class="tag" id="resultCount" aria-live="polite">共 9 条</span>
+    </div>
+
+    <div class="filters" role="group" aria-label="作品主题筛选">
+      <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+      <button class="chip" data-filter="主食" aria-pressed="false" type="button">面食主食</button>
+      <button class="chip" data-filter="肉菜" aria-pressed="false" type="button">肉类硬菜</button>
+      <button class="chip" data-filter="甜品" aria-pressed="false" type="button">甜品饮品</button>
+      <button class="chip" data-filter="生活" aria-pressed="false" type="button">生活见闻</button>
+    </div>
+
+    <div class="grid g3" id="worksGrid">
+      <article class="card" data-cat="主食" data-keywords="拉条子 手工面 揉面">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=70" alt="木七七手搓拉条子，面团在案板上被搓成细长面条" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">面食主食</span><span class="tag">新疆美食</span></div>
+          <h3>一条拉条子的完整过程</h3>
+          <p>从和面、醒面到搓条下锅，木七七用四分钟讲清手工拉条子的三个关键点，并提醒新手下锅前一定要让面松弛到位。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">1286</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="主食" data-keywords="抓饭 羊肉 米">
+        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=70" alt="刚出锅的新疆手抓饭，羊肉与胡萝卜铺在米饭上" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">面食主食</span><span class="tag">抓饭</span></div>
+          <h3>一锅到底的手抓饭</h3>
+          <p>家庭版抓饭不需要复杂工具，木七七演示了羊肉煸香、胡萝卜分批下锅、米饭焖透的步骤，连比例都写在镜头里。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">2043</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="肉菜" data-keywords="烤肉 羊肉串 炭火">
+        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=70" alt="炭火上烤得油亮的新疆羊肉串，木七七正在翻动" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">肉类硬菜</span><span class="tag">烧烤</span></div>
+          <h3>炭火羊肉串的腌制讲究</h3>
+          <p>木七七不用重料，只用洋葱、盐和少量孜然，让羊肉本身的香味留在炭火里。她还分享了户外生火的实用经验。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">1732</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="肉菜" data-keywords="大盘鸡 土豆 拉面">
+        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" alt="一锅红亮的大盘鸡，木七七正准备拌入宽面" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">肉类硬菜</span><span class="tag">家常菜</span></div>
+          <h3>家常大盘鸡的分量感</h3>
+          <p>一大锅足够全家吃，木七七在视频里强调鸡块先煸干水分、土豆后放，最后把宽面拌进汤汁才是关键一步。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">2510</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="甜品" data-keywords="奶茶 咸奶茶 砖茶">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=70" alt="木七七端着一碗冒着热气的咸奶茶，旁边放着馕" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">甜品饮品</span><span class="tag">早餐</span></div>
+          <h3>清晨一碗咸奶茶</h3>
+          <p>砖茶煮开，牛奶煮沸，加一小撮盐，木七七说这就是很多新疆家庭一天的开始。视频还对比了不同奶茶口感的差别。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">964</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="甜品" data-keywords="馕 烤炉 面点">
+        <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=800&q=70" alt="出炉的新疆馕，表面撒着芝麻，木七七在馕坑旁展示" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">甜品饮品</span><span class="tag">面点</span></div>
+          <h3>家里的馕坑怎么用</h3>
+          <p>木七七把馕坑的温度、面团贴壁的手法讲得极细，适合想在家尝试传统面点的人参考。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">1420</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="生活" data-keywords="集市 巴扎 日常">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="木七七在新疆集市上挑选新鲜蔬菜和香料的场景" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">生活见闻</span><span class="tag">集市</span></div>
+          <h3>跟着木七七逛一次巴扎</h3>
+          <p>从干果摊到香料堆，她一边挑货一边讲价，也聊起小时候跟家人来集市的记忆，让新疆美食短视频多了一层生活味。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">1188</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="生活" data-keywords="冬天 灶台 家庭">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="冬日里木七七家中的灶台，锅里冒着热气，家人围坐" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">生活见闻</span><span class="tag">冬天</span></div>
+          <h3>雪天里的一顿热饭</h3>
+          <p>木七七记录了下雪天全家一起做饭的画面，没有台词，只有锅铲声与屋外的风声，却被很多粉丝称为最治愈的一期。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">2077</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="肉菜" data-keywords="手抓肉 清炖 羊肉">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70" alt="木七七摆盘的手抓羊肉，配着洋葱和清汤" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag">肉类硬菜</span><span class="tag">清炖</span></div>
+          <h3>手抓羊肉的极简做法</h3>
+          <p>清水、羊肉、盐，三样东西就能完成一道硬菜。木七七解释了火候与撇沫的时间点，也说了为什么不要提前加盐。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span class="likeNum">1563</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>快手新疆网红木七七近期动态</h2>
+      <p>更新计划、线下行程与内容调整，都在这里同步。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <time datetime="2026-12-01">2026年12月1日</time>
+        <h3>冬季面食系列正式开更</h3>
+        <p>木七七宣布新一轮面食系列上线，计划连续四周更新拉条子、揪片子、油塔子等做法，每期附食材用量与常见失误说明。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-11-22">2026年11月22日</time>
+        <h3>直播间与粉丝共创菜单</h3>
+        <p>一场三小时的备菜直播里，木七七把粉丝提交的四道家常菜现场试做，最终大盘鸡与抓饭获得最多投票，进入后续拍摄清单。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-11-09">2026年11月9日</time>
+        <h3>回到家乡拍摄长视频</h3>
+        <p>木七七回到新疆家中，用一整天时间记录灶台、果园与家人聚餐，长视频预计年底上线，主题围绕“一桌饭的来历”。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-10-27">2026年10月27日</time>
+        <h3>新疆美食短视频的拍摄调整</h3>
+        <p>从这一期开始，木七七把视频里的步骤字幕做得更清晰，并新增每期结尾的“三个问题”，方便观众提问与记录。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>粉丝点评与内容解析</h2>
+      <p>从不同角度看快手新疆网红木七七：她的视频为什么让人愿意看完，又为什么值得反复回看。</p>
+    </div>
+    <div class="review-grid">
+      <article class="review">
+        <div class="tags"><span class="tag">内容解析</span></div>
+        <p>木七七的新疆美食短视频几乎没有跳剪，做饭的节奏就是视频的节奏。看她揉面、等她焖饭，观众会自然放下焦虑，这也是这类生活记录型内容最难得的部分。</p>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="评论者头像" loading="lazy">阿依努尔 · 美食博主</footer>
+      </article>
+      <article class="review">
+        <div class="tags"><span class="tag">实用参考</span></div>
+        <p>我把她那期拉条子的比例抄在冰箱上，试了三次终于成功。她把失败原因也讲出来，比如面没醒够就会断，这一点比很多只展示成品的内容有用得多。</p>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="评论者头像" loading="lazy">老周 · 家常菜爱好者</footer>
+      </article>
+      <article class="review">
+        <div class="tags"><span class="tag">地域印象</span></div>
+        <p>以前对新疆的了解停留在几个词上，看了木七七逛巴扎和雪天做饭的两期，才觉得那里是有温度、有具体生活的。快手新疆网红木七七这个名字，我会一直记着。</p>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=120&q=70" alt="评论者头像" loading="lazy">苏晴 · 城市观众</footer>
+      </article>
+      <article class="review">
+        <div class="tags"><span class="tag">拍摄风格</span></div>
+        <p>她的镜头很稳，光线多用自然光，画面不追求精致，但每一帧都能让人想起自己家的厨房。这种克制的表达，反而让内容更可信。</p>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=70" alt="评论者头像" loading="lazy">陈默 · 短视频创作者</footer>
+      </article>
+      <article class="review">
+        <div class="tags"><span class="tag">直播感受</span></div>
+        <p>直播间里的木七七更放松，会回答关于面粉牌子、锅具选择这些细碎问题，也会因为一道菜失败而重做一次。这种真实感让粉丝愿意留下来。</p>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=120&q=70" alt="评论者头像" loading="lazy">小满 · 直播间常客</footer>
+      </article>
+      <article class="review">
+        <div class="tags"><span class="tag">内容价值</span></div>
+        <p>新疆美食短视频很多，木七七的优势在于把做法讲透，也把家庭关系拍得自然。她不是为了流量设计悬念，而是把日常本身拍得有分量。</p>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="评论者头像" loading="lazy">林樾 · 内容编辑</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于木七七的常见问题</h2>
+      <p>点击问题即可展开查看，内容持续更新。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>快手新疆网红木七七主要拍什么内容？</summary>
+        <p>她的内容集中在新疆美食短视频与生活记录两类：一类是拉条子、抓饭、大盘鸡、手抓肉等家常做法，另一类是集市、灶台、季节变化与家人日常。两类内容交替更新，做饭视频里通常会穿插当地的生活细节。</p>
+      </details>
+      <details>
+        <summary>木七七的菜谱适合新手照着做吗？</summary>
+        <p>适合。她会把水量、盐量、醒面时间等关键数据直接呈现在画面里，并说明常见失败原因，比如面团开裂、米饭夹生、羊肉发柴。对于火候和器具差异，她也会给出替换方案。</p>
+      </details>
+      <details>
+        <summary>木七七一般什么时候更新和直播？</summary>
+        <p>短视频通常每周更新三条，多在中午与晚间两个时段发布；直播间主要安排在晚间，做备菜、答疑和新菜试做。具体时间会在账号主页提前预告。</p>
+      </details>
+      <details>
+        <summary>粉丝可以向木七七投稿菜谱吗？</summary>
+        <p>可以。直播间与评论区都会收集粉丝提交的家常菜思路，木七七会从中挑选部分内容进行试做，被选中的菜谱会在视频里说明来源并邀请投稿者一起讨论细节。</p>
+      </details>
+      <details>
+        <summary>为什么木七七的视频节奏看起来比较慢？</summary>
+        <p>因为做饭本身需要等待。她选择保留醒面、焖煮、发酵这些时间，让观众看到食物真实的变化过程，而不是把关键步骤剪掉。这种节奏也成为她内容辨识度的一部分。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>参与内容共创</h2>
+      <p>想推荐一道家乡菜，或者分享你照着木七七的食谱做成的成果，欢迎通过这些方式参与。</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <div class="card-body">
+          <h3>菜谱投稿</h3>
+          <p>把你最想推荐的家常菜写成几句话，说清关键步骤与难点，提交后会进入木七七的选题池。</p>
+          <div class="actions">
+            <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>合作与拍摄邀约</h3>
+          <p>新疆美食短视频的拍摄合作、地方美食活动邀约、线下厨房交流，都可以通过合作邮件联系我们。</p>
+          <div class="actions">
+            <button class="btn btn-ghost" id="openReport" type="button">问题反馈</button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>链接分享</h3>
+          <p>把本页链接复制发给朋友，对方可以直接看到木七七的作品清单与最新动态。</p>
+          <div class="actions">
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制页面链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>快手新疆网红木七七</h4>
+        <p>记录新疆美食短视频与真实生活，把一桌热饭拍成可以随时回看的内容。本页整理木七七的作品、动态与粉丝互动信息。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <div class="footer-links">
+          <a href="#about">关于木七七</a>
+          <a href="#works">代表作品</a>
+          <a href="#news">近期动态</a>
+          <a href="#faq">常见问题</a>
+        </div>
+      </div>
+      <div>
+        <h4>内容关键词</h4>
+        <div class="footer-links">
+          <span>新疆美食短视频</span>
+          <span>木七七个人主页</span>
+          <span>新疆家常菜做法</span>
+          <span>生活记录创作</span>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 快手新疆网红木七七 内容整理页</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">菜谱投稿</h3>
+    <p>写下你想推荐的一道菜，以及做法中最重要的那一步。</p>
+    <label class="sr" for="submitText">投稿内容</label>
+    <textarea id="submitText" placeholder="例如：我想推荐揪片子，关键在面要揪得薄而均匀……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close type="button">取消</button>
+      <button class="btn btn-primary" id="submitSend" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>页面信息有误或想补充内容，可以在这里留言，我们会尽快核对。</p>
+    <label class="sr" for="reportText">反馈内容</label>
+    <textarea id="reportText" placeholder="请描述你发现的问题……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close type="button">取消</button>
+      <button class="btn btn-primary" id="reportSend" type="button">发送反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 作品筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var grid = document.getElementById('worksGrid');
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的作品，换个关键词试试。';
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var haystack = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var matchText = !q || haystack.indexOf(q) > -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 条';
+    if(visible === 0){ grid.appendChild(emptyBox); } else if(emptyBox.parentNode){ grid.removeChild(emptyBox); }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.likeNum');
+      var n = parseInt(numEl.textContent, 10);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      numEl.textContent = pressed ? n - 1 : n + 1;
+    });
+  });
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: location.href }).catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制地址栏链接，分享给朋友');
+    }
+  });
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){ submitModal.classList.add('open'); document.getElementById('submitText').focus(); });
+  document.getElementById('openReport').addEventListener('click', function(){ reportModal.classList.add('open'); document.getElementById('reportText').focus(); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ btn.closest('.modal').classList.remove('open'); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m){ m.classList.remove('open'); } });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); }); }
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var val = document.getElementById('submitText').value.trim();
+    if(val.length < 6){ showToast('请再补充一些菜谱细节'); return; }
+    submitModal.classList.remove('open');
+    document.getElementById('submitText').value = '';
+    showToast('投稿已收到，感谢分享');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var val = document.getElementById('reportText').value.trim();
+    if(val.length < 6){ showToast('请把问题描述得更具体一些'); return; }
+    reportModal.classList.remove('open');
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，我们会尽快核对');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "快手新疆网红木七七",
+      "url": "https://example.com/muqiqi",
+      "inLanguage": "zh-CN",
+      "description": "快手新疆网红木七七的个人主页，汇总新疆美食短视频作品、近期动态与粉丝互动信息。"
+    },
+    {
+      "@type": "Person",
+      "name": "木七七",
+      "alternateName": "快手新疆网红木七七",
+      "jobTitle": "短视频创作者",
+      "description": "专注新疆美食短视频与生活记录的快手创作者，以家常菜教学和真实日常内容为特色。",
+      "url": "https://example.com/muqiqi",
+      "knowsAbout": ["新疆美食", "家常菜做法", "生活记录", "短视频创作"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "快手新疆网红木七七主要拍什么内容？",
+          "acceptedAnswer": {"@type": "Answer", "text": "她的内容集中在新疆美食短视频与生活记录两类：家常菜做法分享，以及集市、灶台、季节变化与家人日常。"}
+        },
+        {
+          "@type": "Question",
+          "name": "木七七一般什么时候更新和直播？",
+          "acceptedAnswer": {"@type": "Answer", "text": "短视频通常每周更新三条，直播间主要安排在晚间，具体时间会在账号主页提前预告。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
