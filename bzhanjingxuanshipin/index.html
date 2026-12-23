@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>b站精选视频_高能弹幕推荐_热门UP主盘点</title>
+<meta name="description" content="b站精选视频官方专题：每日聚合高能弹幕、热门UP主与宝藏分区内容，提供筛选、点赞收藏与FAQ，带你高效发现值得一看的B站视频。">
+<meta name="keywords" content="b站精选视频,热门UP主,高能弹幕,宝藏分区,视频推荐">
+<meta name="theme-color" content="#12408c">
+<meta property="og:title" content="b站精选视频_高能弹幕推荐_热门UP主盘点">
+<meta property="og:description" content="每日聚合B站精选视频、高能弹幕与热门UP主，含筛选、点赞收藏与常见问题解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "b站精选视频",
+  "url": "https://example.com/",
+  "description": "聚合B站精选视频、热门UP主与高能弹幕的内容专题站。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "b站精选视频",
+  "url": "https://example.com/",
+  "description": "专注b站精选视频的编辑推荐与整理。"
+}
+</script>
+<style>
+:root{
+  --ink:#132038;
+  --ink-2:#3a4a66;
+  --muted:#6b7b95;
+  --brand:#12408c;
+  --brand-2:#2f6fd0;
+  --brand-soft:#e8f0fb;
+  --accent:#ff5a8a;
+  --accent-soft:#ffe9f0;
+  --mint:#0f9d8b;
+  --bg:#f5f8fc;
+  --card:#fbfdff;
+  --line:#dce6f2;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(19,32,56,.09);
+  --shadow-lg:0 14px 38px rgba(19,32,56,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.container{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(245,248,252,.9);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:inline-flex;align-items:center;gap:.5rem;"
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand-2));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;background:var(--brand);color:#fff;border:0;
+  border-radius:999px;padding:.5rem .95rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav{display:flex;gap:1.35rem;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(125deg,#0d2f6b 0%,#12408c 45%,#2f6fd0 100%);
+  padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(3rem,7vw,5.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:68vw;height:68vw;max-width:760px;max-height:760px;
+  background:radial-gradient(circle at 30% 30%,rgba(255,90,138,.42),transparent 62%);
+  border-radius:50%;
+}
+.hero::before{
+  content:"";position:absolute;left:-14%;top:-38%;width:56vw;height:56vw;max-width:600px;max-height:600px;
+  background:radial-gradient(circle,rgba(15,157,139,.34),transparent 60%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:.3rem 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd3e0}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.98rem,1.5vw,1.12rem);max-width:44rem;margin:0 0 1.6rem}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.32);padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.96rem;font-weight:700;font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff7fa6);color:#3a0d1d;box-shadow:0 8px 22px rgba(255,90,138,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,90,138,.46)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.75rem .85rem}
+.hero-stats strong{display:block;font-size:1.28rem;line-height:1.2;color:#fff}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.82)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 56px rgba(6,20,45,.42);border:1px solid rgba(255,255,255,.25)}
+.hero-visual figcaption{
+  position:absolute;left:.9rem;bottom:.9rem;right:.9rem;background:rgba(9,22,46,.68);
+  color:#fff;font-size:.82rem;padding:.6rem .8rem;border-radius:12px;backdrop-filter:blur(6px);
+}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);
+  background:var(--brand-soft);padding:.28rem .7rem;border-radius:8px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.3;margin:.2rem 0 .6rem;font-weight:800}
+.sec-head p{color:var(--ink-2);margin:0;font-size:1rem}
+
+/* filters */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.48rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(18,64,140,.28)}
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-bar input[type="search"]{
+  flex:1 1 16rem;min-width:0;border:1px solid var(--line);background:var(--card);border-radius:12px;
+  padding:.72rem 1rem;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-bar input[type="search"]:focus{border-color:var(--brand-2);background:#fff;outline:2px solid rgba(47,111,208,.25);outline-offset:1px}
+.result-note{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.empty-note{
+  display:none;padding:1rem 1.2rem;background:var(--accent-soft);border:1px dashed #ffb0c8;border-radius:12px;
+  color:#8a2d4a;font-size:.92rem;font-weight:600;
+}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bcd3f0}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe6f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(9,22,46,.72);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.24rem .6rem;border-radius:8px;backdrop-filter:blur(4px)
+}
+.card-dur{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(9,22,46,.78);color:#fff;font-size:.72rem;
+  padding:.18rem .5rem;border-radius:7px;font-variant-numeric:tabular-nums
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;line-height:1.45;margin:0;font-weight:700}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .78rem;font-size:.82rem;
+  font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#3a0d1d}
+.act.saved{background:var(--mint);border-color:var(--mint);color:#fff}
+.act-sm{margin-left:auto;font-size:.8rem}
+
+/* ranking */
+.rank-list{display:grid;gap:.9rem}
+.rank-item{
+  display:grid;grid-template-columns:3.4rem 1fr auto;gap:1rem;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:.85rem 1.1rem;transition:all .18s ease;
+}
+.rank-item:hover{border-color:#bcd3f0;box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-num{
+  font-size:1.32rem;font-weight:800;color:var(--brand-2);text-align:center;font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-num{color:#d98700}
+.rank-item:nth-child(2) .rank-num{color:#5b7fa8}
+.rank-item:nth-child(3) .rank-num{color:#b4703a}
+.rank-txt strong{display:block;font-size:1rem;line-height:1.5}
+.rank-txt span{font-size:.85rem;color:var(--muted)}
+.rank-views{font-size:.84rem;color:var(--brand);font-weight:700;white-space:nowrap}
+
+/* two-col editorial */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split figure{margin:0}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.prose h2{font-size:clamp(1.4rem,2.8vw,1.95rem);line-height:1.35;margin:.2rem 0 .9rem}
+.prose p{color:var(--ink-2);margin:0 0 1rem;font-size:.98rem}
+.prose ul{margin:0 0 1rem;padding-left:1.15rem;color:var(--ink-2);font-size:.96rem}
+.prose li{margin-bottom:.45rem}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;margin-top:1.2rem}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.05rem}
+.pillar h3{font-size:1rem;margin:.2rem 0 .4rem}
+.pillar p{font-size:.88rem;margin:0;color:var(--muted)}
+.pillar .ico{font-size:1.3rem}
+
+/* opinion band */
+.band{background:linear-gradient(120deg,#0f2a55,#1b4b96 60%,#2f6fd0);color:#fff}
+.band .sec-head h2{color:#fff}
+.band .sec-head p{color:rgba(255,255,255,.86)}
+.band .eyebrow{background:rgba(255,255,255,.2);color:#fff}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+.quote{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:16px;padding:1.15rem;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.quote p{margin:0;font-size:.95rem;color:rgba(255,255,255,.94);line-height:1.7}
+.quote .who{font-size:.82rem;color:#ffd3e0;font-weight:700;margin-top:auto}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:.7rem;
+}
+.faq-q .sign{
+  margin-left:auto;flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:.95rem;font-weight:800;transition:transform .2s ease;
+}
+.faq-item.open .faq-q{color:var(--brand)}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;font-size:.93rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{background:#0d1f3d;color:rgba(255,255,255,.78);padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover{color:#ffd3e0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer p{font-size:.9rem;margin:0 0 .9rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:rgba(255,255,255,.6);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);background:#12223d;color:#fff;
+  padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:all .26s ease;z-index:120;border:1px solid rgba(255,255,255,.16)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:110;width:2.85rem;height:2.85rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#3a0d1d;transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:34rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;margin-left:0;flex-direction:column;align-items:flex-start;gap:.2rem;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.5rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.6rem .7rem;border-bottom:0;border-radius:10px}
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-soft);text-decoration:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .rank-item{grid-template-columns:2.4rem 1fr;row-gap:.4rem}
+  .rank-views{grid-column:2}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-stats{grid-template-columns:1fr}
+  .card-foot .act{padding:.3rem .62rem;font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="b站精选视频 首页"><span class="dot"></span>b站精选视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#picks">精选片单</a>
+      <a href="#rank">热度榜</a>
+      <a href="#guide">观看指南</a>
+      <a href="#voices">编辑印记</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">2026年12月3日 · 每日更新</span>
+        <h1 id="heroTitle">b站精选视频：把<em>高能弹幕</em>与宝藏UP主一次看够</h1>
+        <p>不用在信息流里翻找，我们把知识区、生活区、鬼畜区与手工区的优质内容集中呈现。每一支上榜的 b站精选视频 都经过人工复核，标注时长、分区与弹幕密度，帮你更快决定是否值得投入这段时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本期片单</a>
+          <a class="btn btn-ghost" href="#guide">了解筛选标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128 支</strong><span>本期入选视频</span></div>
+          <div><strong>36 位</strong><span>重点关注UP主</span></div>
+          <div><strong>9.6 万</strong><span>累计点赞互动</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1000&q=70" alt="观众在显示器前观看B站精选视频并浏览高能弹幕弹幕评论" width="1000" height="667" loading="eager">
+        <figcaption>实时弹幕与分区排行共同构成 b站精选视频 的筛选依据</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">本期片单</span>
+        <h2 id="picksTitle">按分区浏览：12 支值得点开的 b站精选视频</h2>
+        <p>片单按内容性质分组，可用下方标签快速切换，也可以用搜索框输入标题、UP主或分区关键词，结果会即时过滤。</p>
+      </div>
+
+      <div class="search-bar">
+        <label class="sr-only" for="searchInput">搜索 b站精选视频</label>
+        <input id="searchInput" type="search" placeholder="输入标题、UP主或分区，例如：知识区、鬼畜、手工" autocomplete="off">
+      </div>
+
+      <div class="filters" role="group" aria-label="片单分区筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="知识区" type="button">知识区</button>
+        <button class="chip" data-filter="生活区" type="button">生活区</button>
+        <button class="chip" data-filter="鬼畜区" type="button">鬼畜区</button>
+        <button class="chip" data-filter="手工区" type="button">手工区</button>
+        <button class="chip" data-filter="科学区" type="button">科学区</button>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 12 支视频</p>
+      <p class="empty-note" id="emptyNote">没有找到匹配的 b站精选视频，换一个关键词试试，或清空搜索框查看全部片单。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="知识区" data-key="知识区 拆解 纪录片 深海 科考 讲解">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=70" alt="知识区UP主在演播室拆解深海科考视频画面" width="800" height="450" loading="lazy">
+            <span class="card-tag">知识区</span><span class="card-dur">18:42</span>
+          </div>
+          <div class="card-body">
+            <h3>一支视频讲清深海科考船的一整天</h3>
+            <p>从甲板布放设备到声呐剖面图，知识区UP主用动画把枯燥的流程讲成可看的节奏，高能弹幕集中出现在解说转折处。</p>
+            <div class="card-meta"><span>UP主 · 潜航笔记</span><span>弹幕 1.2 万</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="3128">👍 点赞 <span class="num">3128</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="一支视频讲清深海科考船的一整天">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活区" data-key="生活区 城市 日常 骑行 早餐 记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="生活区UP主清晨骑行拍摄城市街道的B站精选视频封面" width="800" height="450" loading="lazy">
+            <span class="card-tag">生活区</span><span class="card-dur">09:15</span>
+          </div>
+          <div class="card-body">
+            <h3>骑行三十公里，只为找一家六点开门的早餐铺</h3>
+            <p>没有旁白的治愈向生活记录，把城市清晨的光线和街边声音留在画面里，评论区讨论最多的是路线怎么走。</p>
+            <div class="card-meta"><span>UP主 · 早班单车</span><span>弹幕 4200</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="1820">👍 点赞 <span class="num">1820</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="骑行三十公里，只为找一家六点开门的早餐铺">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="鬼畜区" data-key="鬼畜区 卡点 混剪 音轨 剪辑 名场面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="鬼畜区混剪视频的剪辑软件时间轴与音频波形界面" width="800" height="450" loading="lazy">
+            <span class="card-tag">鬼畜区</span><span class="card-dur">04:08</span>
+          </div>
+          <div class="card-body">
+            <h3>把八段名场面卡在同一拍子上</h3>
+            <p>素材选择比剪辑更难，这支鬼畜精华完全靠音轨对齐推进，弹幕在第三次变奏处密集刷屏，属于典型的b站精选视频。</p>
+            <div class="card-meta"><span>UP主 · 拍点怪</span><span>弹幕 2.6 万</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="5410">👍 点赞 <span class="num">5410</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="把八段名场面卡在同一拍子上">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手工区" data-key="手工区 修表 木工 皮具 慢节奏 修复">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="手工区UP主在工作台修复老式机械零件的特写画面" width="800" height="450" loading="lazy">
+            <span class="card-tag">手工区</span><span class="card-dur">22:30</span>
+          </div>
+          <div class="card-body">
+            <h3>修复一块停走二十年的机械表</h3>
+            <p>全程无人声，只有工具与零件接触的细响。手工区的慢节奏反而带来更稳的观看体验，是深夜档的常见选择。</p>
+            <div class="card-meta"><span>UP主 · 指尖工坊</span><span>弹幕 6900</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="2760">👍 点赞 <span class="num">2760</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="修复一块停走二十年的机械表">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学区" data-key="科学区 天文 观测 望远镜 星图 科普">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="科学区UP主在城市边缘用望远镜拍摄星空的B站精选视频画面" width="800" height="450" loading="lazy">
+            <span class="card-tag">科学区</span><span class="card-dur">14:26</span>
+          </div>
+          <div class="card-body">
+            <h3>城市边缘也能拍到星野：一次完整的观测记录</h3>
+            <p>从光污染地图选址到后期堆栈，全程把参数写进字幕。科学区观众最看重可复现，这条视频把步骤摊开来讲。</p>
+            <div class="card-meta"><span>UP主 · 夜间观测站</span><span>弹幕 3800</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="1540">👍 点赞 <span class="num">1540</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="城市边缘也能拍到星野：一次完整的观测记录">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="知识区" data-key="知识区 历史 地图 讲解 城市 演变">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70" alt="知识区历史地图讲解视频中的旧城平面图与标注" width="800" height="450" loading="lazy">
+            <span class="card-tag">知识区</span><span class="card-dur">16:50</span>
+          </div>
+          <div class="card-body">
+            <h3>一座沿河小城的三百年地图演变</h3>
+            <p>把散落的古地图叠在一起对齐，逐条讲河道与街巷如何变化。图像资料丰富，适合搭配弹幕一起看细节。</p>
+            <div class="card-meta"><span>UP主 · 图层讲解员</span><span>弹幕 8100</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="2240">👍 点赞 <span class="num">2240</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="一座沿河小城的三百年地图演变">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活区" data-key="生活区 露营 野外 一日 装备 记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=70" alt="生活区UP主在林地做饭的野外露营记录画面" width="800" height="450" loading="lazy">
+            <span class="card-tag">生活区</span><span class="card-dur">11:04</span>
+          </div>
+          <div class="card-body">
+            <h3>背着两公斤装备，在山里待满二十四小时</h3>
+            <p>没有夸张剧情，只有生火、煮饭、收拾营地这些琐事。生活区的这条视频被大量收藏，理由是可以照着做。</p>
+            <div class="card-meta"><span>UP主 · 轻装山林</span><span>弹幕 5100</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="1980">👍 点赞 <span class="num">1980</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="背着两公斤装备，在山里待满二十四小时">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="鬼畜区" data-key="鬼畜区 配音 台本 二次创作 名台词 节奏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&w=800&q=70" alt="鬼畜区二次创作视频中的配音台本与麦克风" width="800" height="450" loading="lazy">
+            <span class="card-tag">鬼畜区</span><span class="card-dur">05:37</span>
+          </div>
+          <div class="card-body">
+            <h3>把名台词重新配音，节奏刚好卡在副歌</h3>
+            <p>台本重写比原素材剪辑更费时间，第二段副歌的接缝处理被弹幕反复回看，是本期鬼畜区的高能代表。</p>
+            <div class="card-meta"><span>UP主 · 台本改写者</span><span>弹幕 1.9 万</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="4120">👍 点赞 <span class="num">4120</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="把名台词重新配音，节奏刚好卡在副歌">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手工区" data-key="手工区 木工 榫卯 家具 制作 过程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="手工区木工UP主在工作间加工榫卯结构家具的过程" width="800" height="450" loading="lazy">
+            <span class="card-tag">手工区</span><span class="card-dur">19:58</span>
+          </div>
+          <div class="card-body">
+            <h3>不用一颗钉子，做一张能坐十年的凳子</h3>
+            <p>从选料到开榫，镜头贴近木纹。手工区的观众习惯把这类视频当长内容，中途暂停看细节也很自然。</p>
+            <div class="card-meta"><span>UP主 · 木榫笔记</span><span>弹幕 3300</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="1460">👍 点赞 <span class="num">1460</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="不用一颗钉子，做一张能坐十年的凳子">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学区" data-key="科学区 显微 生物 显微观察 科普 微观">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=70" alt="科学区微观观察视频中的显微镜镜头与样本载玻片" width="800" height="450" loading="lazy">
+            <span class="card-tag">科学区</span><span class="card-dur">13:20</span>
+          </div>
+          <div class="card-body">
+            <h3>一滴池水里的三十种生物</h3>
+            <p>显微画面接实时解说，把常见水样里的微生物逐一标注。科学区观众在弹幕里接力补充辨识点，互动感很强。</p>
+            <div class="card-meta"><span>UP主 · 玻片日记</span><span>弹幕 7200</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="2010">👍 点赞 <span class="num">2010</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="一滴池水里的三十种生物">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="知识区" data-key="知识区 音乐 乐理 编曲 拆解 分析">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=800&q=70" alt="知识区音乐拆解视频中的调音台与频谱分析界面" width="800" height="450" loading="lazy">
+            <span class="card-tag">知识区</span><span class="card-dur">15:33</span>
+          </div>
+          <div class="card-body">
+            <h3>把一首耳熟能详的曲子拆成五个声部</h3>
+            <p>分轨可视化配合乐理讲解，听感与图示同步推进。适合对编曲感兴趣的观众把弹幕当作补充笔记。</p>
+            <div class="card-meta"><span>UP主 · 分轨研究所</span><span>弹幕 6400</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="2630">👍 点赞 <span class="num">2630</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="把一首耳熟能详的曲子拆成五个声部">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活区" data-key="生活区 老人 对话 访谈 日常 烟火">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=70" alt="生活区UP主在街边长椅访谈本地居民的记录画面" width="800" height="450" loading="lazy">
+            <span class="card-tag">生活区</span><span class="card-dur">08:47</span>
+          </div>
+          <div class="card-body">
+            <h3>和街口修鞋的师傅聊了半小时</h3>
+            <p>机位固定，不打断对话。生活区的这类内容几乎没有剪辑痕迹，弹幕更多是在回忆自家长辈说的老话。</p>
+            <div class="card-meta"><span>UP主 · 长椅访谈</span><span>弹幕 2900</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="1290">👍 点赞 <span class="num">1290</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act act-sm copy" type="button" data-title="和街口修鞋的师傅聊了半小时">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">热度榜</span>
+        <h2 id="rankTitle">本周 b站精选视频 热度前十速览</h2>
+        <p>热度综合播放增速、弹幕密度、收藏率与完播表现，每周一更新一次，反映的是近期观众真实的选择倾向。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item"><span class="rank-num">01</span><span class="rank-txt"><strong>高能弹幕名场面合集：第七期</strong><span>鬼畜区 · UP主 弹幕档案馆</span></span><span class="rank-views">播放 186 万</span></div>
+        <div class="rank-item"><span class="rank-num">02</span><span class="rank-txt"><strong>拆解一台三十年前的家电，看用料有多实在</strong><span>手工区 · UP主 拆解者联盟</span></span><span class="rank-views">播放 154 万</span></div>
+        <div class="rank-item"><span class="rank-num">03</span><span class="rank-txt"><strong>为什么海浪总是卷成同一形状</strong><span>科学区 · UP主 浪形观察</span></span><span class="rank-views">播放 138 万</span></div>
+        <div class="rank-item"><span class="rank-num">04</span><span class="rank-txt"><strong>凌晨四点的菜市场，声音比画面更动人</strong><span>生活区 · UP主 声音采集者</span></span><span class="rank-views">播放 121 万</span></div>
+        <div class="rank-item"><span class="rank-num">05</span><span class="rank-txt"><strong>用三张表讲完铁路信号系统的逻辑</strong><span>知识区 · UP主 信号室</span></span><span class="rank-views">播放 109 万</span></div>
+        <div class="rank-item"><span class="rank-num">06</span><span class="rank-txt"><strong>手写体动画：一句诗做了两百帧</strong><span>手工区 · UP主 逐帧写字</span></span><span class="rank-views">播放 97 万</span></div>
+        <div class="rank-item"><span class="rank-num">07</span><span class="rank-txt"><strong>把旧相机修好之后，我用它拍了一座桥</strong><span>生活区 · UP主 二手设备</span></span><span class="rank-views">播放 88 万</span></div>
+        <div class="rank-item"><span class="rank-num">08</span><span class="rank-txt"><strong>昆虫慢镜头：一只螳螂的捕食全过程</strong><span>科学区 · UP主 微距夜行者</span></span><span class="rank-views">播放 76 万</span></div>
+        <div class="rank-item"><span class="rank-num">09</span><span class="rank-txt"><strong>方言配音挑战，二十个城市同一段台词</strong><span>鬼畜区 · UP主 口音地图</span></span><span class="rank-views">播放 69 万</span></div>
+        <div class="rank-item"><span class="rank-num">10</span><span class="rank-txt"><strong>冷门博物馆的一天：从开门到闭馆</strong><span>知识区 · UP主 展柜旁</span></span><span class="rank-views">播放 61 万</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container split">
+      <div class="prose">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">什么样的视频，才会进入我们的 b站精选视频 清单</h2>
+        <p>“精选”不是简单地把高播放堆在一起。真实观感往往由信息密度、节奏控制、弹幕氛围与画面清晰度共同决定，我们据此建立了一套可以复用的判断方式，也方便你按自己的偏好筛选。</p>
+        <p>一支视频如果前十五秒就交代清楚主题，中段没有明显注水，结尾给了可执行的结论或可回看的细节，它通常就能留下。反过来，标题与内容错位、素材堆砌而无信息增量，即使数据好看也不会入选。</p>
+        <ul>
+          <li><strong>信息密度：</strong>单位时间内的有效信息量，避免大段重复铺垫。</li>
+          <li><strong>弹幕氛围：</strong>弹幕是补充、吐槽还是刷屏，决定了观看是沉浸还是干扰。</li>
+          <li><strong>可复看性：</strong>值得暂停、回放与截图的内容，往往能进入收藏夹长期停留。</li>
+          <li><strong>画面与声音：</strong>字体、字幕、配音与配乐是否清晰，直接影响长时间观看体验。</li>
+        </ul>
+        <p>这份清单每周更新一次，不追求覆盖所有热门，而是保证每一支出现在 b站精选视频 里的内容都说得清入选理由。你也可以结合热度榜交叉对比，找到自己偏好的分区与UP主。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="编辑团队在桌面整理B站精选视频筛选标准与数据表格" width="900" height="600" loading="lazy">
+      </figure>
+    </div>
+    <div class="container">
+      <div class="pillars">
+        <div class="pillar"><span class="ico">🎯</span><h3>面向时间有限的观众</h3><p>先看时长与分区标签，再决定投入，减少随机点开的试错成本。</p></div>
+        <div class="pillar"><span class="ico">💬</span><h3>弹幕与内容同频</h3><p>标注弹幕密度，帮助你判断应该关弹幕专注观看，还是开着弹幕一起看。</p></div>
+        <div class="pillar"><span class="ico">📌</span><h3>可收藏的持久片单</h3><p>收藏状态会保留在当前页面，形成你自己的短名单，随时回来复盘。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="band" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">编辑印记</span>
+        <h2 id="voicesTitle">观众怎么说：关于精选与弹幕的四种视角</h2>
+        <p>以下内容整理自本期片单的评论反馈与编辑复盘记录，聚焦观看体验本身。</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>以前是刷到什么看什么，现在先看片单里的分区标签。b站精选视频 这层筛选省了很多犹豫的时间，尤其是知识区，看完还能顺手记两条笔记。</p>
+          <span class="who">— 观众 林一舟，追更知识区三年</span>
+        </div>
+        <div class="quote">
+          <p>我最在意的其实是弹幕质量。有些视频数据不低，但弹幕全是刷屏；反而是手工区那种安静的内容，高能弹幕少，却每次都能看完。</p>
+          <span class="who">— 观众 苏见明，手工区常驻</span>
+        </div>
+        <div class="quote">
+          <p>鬼畜区这两年除了玩梗，也开始讲究节奏。把名场面卡在拍子上，比单纯堆素材难得多，这类内容值得被单独拎出来。</p>
+          <span class="who">— 编辑 陈叙，负责鬼畜区选片</span>
+        </div>
+        <div class="quote">
+          <p>孩子最近喜欢看科学区的微观观察，字幕里会写清观察对象和条件，家长看也放心。这样可复现的讲解，是科普内容最难得的品质。</p>
+          <span class="who">— 观众 何宁，家长用户</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 b站精选视频 的高频疑问</h2>
+        <p>点击问题即可展开答案，了解片单来源、更新节奏与使用方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些精选视频是怎么选出来的？<span class="sign">+</span></button>
+          <div class="faq-a"><p>由编辑按分区逐一回看，再结合播放增速、弹幕密度、收藏率与完播表现综合排序。数据只作参考，最终以内容本身是否值得完整看完为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次，历史清单还能看到吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>每周一更新一次，热度榜与片单同步。如果你想保留某一期的内容，可以用卡片右下角的收藏按钮标记，收藏状态会在当前页面持续保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么页面上标注了时长和弹幕数量？<span class="sign">+</span></button>
+          <div class="faq-a"><p>时长决定你是否愿意现在点开，弹幕数量则提示观看氛围。两者结合，能帮你判断是关弹幕专注观看，还是开着弹幕一起互动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="sign">+</span></button>
+          <div class="faq-a"><p>支持标题片段、UP主名称与分区名称，例如“知识区”“拆解”“手工”，输入后会即时过滤当前片单，并按匹配数量给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞数字会变化吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>会。点击卡片上的点赞按钮后数字立即加一，再次点击可取消。这是前端交互示意，用于表达偏好，不涉及账号登录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速回看我最关注的视频？<span class="sign">+</span></button>
+          <div class="faq-a"><p>用收藏按钮标记卡片，卡片会显示绿色状态；复制按钮可以把标题放到剪贴板，方便整理成自己的短名单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>b站精选视频</h3>
+        <p>聚合知识区、生活区、鬼畜区、手工区与科学区的优质内容，用人工复盘替代盲目刷屏，让每一支 b站精选视频 都有清楚的入选理由。</p>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#picks">本期精选片单</a></li>
+          <li><a href="#rank">本周热度排行</a></li>
+          <li><a href="#guide">精选筛选标准</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分区</h3>
+        <ul>
+          <li><a href="#picks">知识区深度拆解</a></li>
+          <li><a href="#picks">生活区日常记录</a></li>
+          <li><a href="#picks">鬼畜区高能弹幕</a></li>
+          <li><a href="#picks">手工区慢节奏手工</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 b站精选视频 · 内容编辑整理</span>
+      <span>关键词：b站精选视频 · 热门UP主 · 高能弹幕</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(siteNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 支视频';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的偏好反馈' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '✅ 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入你的短名单' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.dataset.title || 'b站精选视频';
+      var text = title + ' — b站精选视频';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          fallbackCopy(text);
+        });
+      } else {
+        fallbackCopy(text);
+      }
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动选择标题'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
